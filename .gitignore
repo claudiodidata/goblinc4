@@ -1,0 +1,20 @@
+docs/
+src/test
+
+# Gradle
+.gradle/
+build/
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# Hytale SDK local — cada dev copia da sua instalação
+libs/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

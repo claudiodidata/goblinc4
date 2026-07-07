@@ -1,0 +1,18 @@
+{
+  "Group": "com.goblinc4",
+  "Name": "goblinc4",
+  "Version": "1.0.0",
+  "Description": "Adds a tactical Goblin C4 explosive block with a detonation UI and configurable blast radius.",
+  "Authors": [
+    {
+      "Name": "goblinc4"
+    }
+  ],
+  "Website": "",
+  "ServerVersion": "2026.03.26-89796e57b",
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "DisabledByDefault": false,
+  "IncludesAssetPack": true,
+  "Main": "com.goblinc4.GoblinC4Plugin"
+}

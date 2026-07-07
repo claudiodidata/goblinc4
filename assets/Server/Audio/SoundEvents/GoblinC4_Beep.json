@@ -1,0 +1,11 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Items/GoblinC4/beep_loop.ogg"
+      ]
+    }
+  ],
+  "MaxDistance": 16,
+  "Volume": 4
+}

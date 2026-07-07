@@ -1,0 +1,11 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Items/GoblinC4/explosion.ogg"
+      ]
+    }
+  ],
+  "MaxDistance": 64,
+  "Volume": 10
+}

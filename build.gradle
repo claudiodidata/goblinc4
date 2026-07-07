@@ -1,0 +1,37 @@
+plugins {
+    id 'java'
+}
+
+group = 'com.goblinc4'
+version = '1.0.0'
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    compileOnly files('libs/HytaleServer.jar')
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.10.0'
+    testImplementation 'org.mockito:mockito-core:5.7.0'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+test {
+    useJUnitPlatform()
+}
+
+jar {
+    archiveFileName = "goblinc4-${version}.jar"
+
+    from('assets') {
+        include 'manifest.json'
+        include 'Common/**'
+        include 'Server/**'
+        include 'Server/Languages/**'
+    }
+}
