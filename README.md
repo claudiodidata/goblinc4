@@ -1,4 +1,7 @@
-# Goblin C4
+# Goblin C4 - Hytale Plugin
+
+- Goblin C4 - official - (https://www.curseforge.com/hytale/mods/goblin-c4)
+- Donates - (https://ko-fi.com/didata)
 
 A Hytale server plugin that adds a craftable, stick-to-anywhere C4 charge with
 a 5-second fuse and an 8×8×8 destruction radius.
